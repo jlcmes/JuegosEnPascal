@@ -1,0 +1,15 @@
+# Los fuentes de Turbo Pascal usan la codificación de DOS (CP850) y CRLF.
+# Git los guarda en UTF-8, para que GitHub muestre bien tildes y marcos, y los
+# convierte a CP850 al clonar, para poder abrirlos con el IDE de Turbo Pascal.
+*.PAS  text working-tree-encoding=CP850 eol=crlf
+*.TXT  text working-tree-encoding=CP850 eol=crlf
+
+*.EXE  binary
+*.DAT  binary
+*.BGI  binary
+*.CHR  binary
+*.wasm binary
+*.jsdos binary
+
+# Biblioteca externa: que no cuente en las estadísticas de lenguajes.
+docs/js-dos/** linguist-vendored

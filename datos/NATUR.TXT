@@ -1,0 +1,100 @@
+¿Cuántas veces se puede restar 1 de 111?
+1: 110
+2: 111
+3: 1
+1
+¿Con qué instrumento musical de percusión se asocian los frenos de un coche?
+1: Bombo
+2: Tambor
+3: Disco
+2
+¿Cuánto valen siete sardinas y media si cada sardina y media cuesta una peseta y media?
+1: Cinco pesetas
+2: Siete pesetas y media
+3: Siete pesetas
+2
+¿En qué parte de una casa está el alero?
+1: En el tejado
+2: En el balcón
+3: En el sótano
+1
+¿Cómo está el clavo al que te agarras como última oportunidad?
+1: Mojado
+2: Pegajoso
+3: Ardiendo
+3
+¿Donde estaba Arquímedes cuando inventó su célebre principio?
+1: Durmiendo
+2: En la bañera
+3: En el jardín
+2
+¿Qué científico dictó sus teorías sobre el universo desde una silla de ruedas?
+1: Stephen Hawkins
+2: Albert Einstein
+3: Isaac Newton
+1
+¿Cuál es el planeta más brillante visto desde la Tierra?
+1: Júpiter
+2: Marte
+3: Venus
+3
+¿Cuáles son los tres reinos de la naturaleza?
+1: Animal, mineral y hongos
+2: Hongos, animal y vegetal
+3: Animal, mineral y vegetal
+3
+¿Qué mes tiene 29 días en un año bisiesto?
+1: Febrero
+2: Enero
+3: Todos
+3
+¿A qué parte de un coche hay que darle pastillas?
+1: Al motor
+2: A los frenos
+3: A los amortiguadores
+2
+¿Cuál es el número de la mala suerte?
+1: El 7
+2: El 13
+3: El 11
+2
+¿A qué parte de un cuadrado es igual la raíz cuadrada de su área?
+1: A su lado
+2: Al cuadrado de su diagonal
+3: Al cuadrado de su base
+1
+¿Qué medio de transporte puede entrar en pérdida?
+1: Tren
+2: Barco
+3: Avión
+3
+¿Qué carrera debes estudiar para ser un experto en leyes?
+1: Economía
+2: Derecho
+3: Medicina
+2
+¿Cuántas patas tiene un ofidio?
+1: Diez
+2: Una
+3: Ninguna
+3
+¿De qué figura es el área que se mide multiplicando la base por la altura y dividido por dos?
+1: Del triángulo
+2: Del trapecio
+3: Del rectángulo
+1
+¿En qué parte del Globo Terráqueo su paralelo es sólo un punto?
+1: En el ecuador
+2: En el meridiano 0
+3: En los Polos
+3
+¿Qué es la E.P.A.?
+1: La Asociación de Productores Europeos
+2: La Estructura Política Agrária
+3: La Encuesta de Población ActivA
+3
+¿Qué tipo de software informático puede albergar hasta 640 megas?
+1: Un disco duro
+2: Un CD
+3: Un DVD
+2

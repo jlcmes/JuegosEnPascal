@@ -776,7 +776,10 @@ Begin
 end;
 Assign(FichPregunta,Ficherodat);
 Reset(FichPregunta);
-NumPregunta := Random(Regs(FicheroDat) - 1);
+{ CORREGIDO: Random(N) ya devuelve de 0 a N-1. Al restar 1 nunca salía la
+  última pregunta de cada categoría. }
+{NumPregunta := Random(Regs(FicheroDat) - 1);}
+NumPregunta := Random(Regs(FicheroDat));
 Seek(FichPregunta,NumPregunta);
 Read(FichPregunta,Pregunta);
 
@@ -878,6 +881,10 @@ barridovertical(Black);
 Repeat
 Tablero1;
 Tablero2;
-Until NKesos1 or NKesos2 = 5;
+{ CORREGIDO: "or" se evalúa antes que "=", y entre números opera bit a bit.
+  La partida se cortaba sin ganador con 4 quesitos de un jugador y 1 del otro,
+  porque (4 or 1) = 5. }
+{Until NKesos1 or NKesos2 = 5;}
+Until (NKesos1 = 5) or (NKesos2 = 5);
 Closegraph;
 END.

@@ -453,8 +453,12 @@ begin
 randomize;
 repeat
 z := z+1;
-ejex := random(9);
-ejey := random(9);
+{ CORREGIDO: random(9) devuelve de 0 a 8, así que nunca había tanques en la
+  fila ni en la columna 9. }
+{ejex := random(9);}
+{ejey := random(9);}
+ejex := random(10);
+ejey := random(10);
 tablero[ejex, ejey] := 1;
 {write(ejex,ejey); {desactivar para no ver los resultados}
 until z = 20; {numero de tankes}

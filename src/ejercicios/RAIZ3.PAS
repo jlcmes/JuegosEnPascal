@@ -7,7 +7,9 @@ Write(' Coeficiente de X² (Ejem.: AX² => A)  => ');
 Readln(A);
 Write(' Valor de B (Ejem.: B => B)  => ');
 Readln(B);
-if (-B/A)>0 then
+{ CORREGIDO: con >0 se rechazaba B = 0, cuya solución es X = 0. }
+{if (-B/A)>0 then}
+if (-B/A)>=0 then
 begin
   X := Sqrt(-B/A);
   Writeln(' El resultado es X = ', X:5:2);

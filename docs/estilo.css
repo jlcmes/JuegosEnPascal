@@ -1,0 +1,61 @@
+/* Colores del IDE de Turbo Pascal 7.0 */
+:root {
+  --azul: #0000a8;
+  --gris: #a8a8a8;
+  --amarillo: #fcfc54;
+  --verde: #00a800;
+}
+
+/* Los estilos de js-dos cambian "display"; [hidden] debe seguir ocultando. */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--azul);
+  color: #fff;
+  font: 16px/1.5 ui-monospace, Consolas, "Courier New", monospace;
+}
+
+header, main { max-width: 960px; margin: 0 auto; padding: 16px; }
+h1, h2 { margin: 0; color: var(--amarillo); font-size: 1.4rem; }
+h2 { font-size: 1.15rem; }
+p { margin: 4px 0 0; }
+
+#lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: var(--gris);
+}
+#lista a { padding: 8px 16px; color: #000; text-decoration: none; }
+#lista a:hover, #lista a:focus-visible, #lista a[aria-current] { background: var(--verde); }
+
+/* 4:3, como un monitor de la época, sin pasarse del alto de la ventana. */
+#pantalla {
+  width: min(100%, calc(75vh * 4 / 3));
+  aspect-ratio: 4 / 3;
+  margin: 16px auto 0;
+  background: #000;
+}
+
+button {
+  margin-top: 12px;
+  padding: 6px 14px;
+  border: 0;
+  background: var(--gris);
+  color: #000;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover, button:focus-visible { background: var(--verde); }
+
+/* Botón de js-dos que abre un teclado en pantalla: solo hace falta en
+   pantallas táctiles, y con ratón tapaba una esquina del juego. */
+@media (hover: hover) and (pointer: fine) {
+  .emulator-options { display: none !important; }
+}
+
+/* Dentro del juego solo se ve el puntero de DOS. TRIBIAL2 limita la zona del
+   ratón y DOSBox escala el movimiento a ella, así que los dos punteros no
+   coinciden y ver ambos confunde. */
+.emulator-mouse-overlay { cursor: none; }

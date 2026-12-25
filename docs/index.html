@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos en Turbo Pascal</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="js-dos/js-dos.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Proyectos en Turbo Pascal</h1>
+    <p>Programas de bachillerato (1998-2000) que se ejecutan en tu navegador con DOSBox.</p>
+  </header>
+
+  <!-- app.js rellena la lista y la ficha a partir de juegos.js -->
+  <nav id="lista" aria-label="Juegos"></nav>
+
+  <main>
+    <section id="ficha" hidden>
+      <h2 id="titulo"></h2>
+      <p id="descripcion"></p>
+      <p id="controles"></p>
+      <button id="completa" type="button">Pantalla completa</button>
+    </section>
+    <div id="pantalla" hidden></div>
+    <p id="aviso">Elige un programa para empezar.</p>
+  </main>
+
+  <script src="js-dos/js-dos.js"></script>
+  <script src="juegos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

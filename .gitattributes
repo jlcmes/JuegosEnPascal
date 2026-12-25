@@ -12,4 +12,4 @@
 *.jsdos binary
 
 # Biblioteca externa: que no cuente en las estadísticas de lenguajes.
-docs/js-dos/** linguist-vendored
+docs/js-dos/** linguist-vendored -text

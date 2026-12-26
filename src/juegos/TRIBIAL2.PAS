@@ -197,6 +197,7 @@ Setcolor(White);
 SetTextStyle(SansSerifFont, HorizDir, 4);
 OutTextXY(42, 220, 'EDICION DELUS');
 SetTextStyle(SansSerifFont, HorizDir, 8);
+tecla := #0;
 repeat
 SetColor(Random(GetMaxColor)+1);
 Delay(500);
@@ -212,7 +213,10 @@ begin
        Halt(1)
        end;
 end;
-until keypressed or (mouse.button <> 0);
+{ CORREGIDO: ScanT ya se ha llevado la tecla, así que keypressed volvía a dar
+  False y la pantalla no avanzaba con el teclado, solo con el ratón. }
+{until keypressed or (mouse.button <> 0);}
+until (tecla <> #0) or (mouse.button <> 0);
 
 BarridoVertical(Darkgray);
 BarraVertical(Black);
@@ -244,6 +248,7 @@ if ganador = 1 then
 
 begin
 SetTextStyle(SansSerifFont, HorizDir, 6);
+tecla := #0;
 repeat
 SetColor(Random(GetMaxColor)+1);
 Delay(500);
@@ -259,13 +264,16 @@ begin
        Halt(1)
        end;
 end;
-until keypressed or (mouse.button <> 0);
+{ CORREGIDO: igual que en Espiral. }
+{until keypressed or (mouse.button <> 0);}
+until (tecla <> #0) or (mouse.button <> 0);
 end
 
    else
 
 begin
 SetTextStyle(SansSerifFont, HorizDir, 6);
+tecla := #0;
 repeat
 SetColor(Random(GetMaxColor)+1);
 Delay(500);
@@ -281,7 +289,9 @@ begin
        Halt(1)
        end;
 end;
-until keypressed or (mouse.button <> 0);
+{ CORREGIDO: igual que en Espiral. }
+{until keypressed or (mouse.button <> 0);}
+until (tecla <> #0) or (mouse.button <> 0);
 end;
 
 BarridoVertical(Black);

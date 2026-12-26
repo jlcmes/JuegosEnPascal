@@ -49,10 +49,30 @@ button {
 }
 button:hover, button:focus-visible { background: var(--verde); }
 
-/* Botón de js-dos que abre un teclado en pantalla: solo hace falta en
-   pantallas táctiles, y con ratón tapaba una esquina del juego. */
-@media (hover: hover) and (pointer: fine) {
-  .emulator-options { display: none !important; }
+/* Botón de js-dos que abre un teclado completo en pantalla: tapa una esquina
+   del juego y #teclado lo sustituye. */
+.emulator-options { display: none !important; }
+
+/* Con pantalla táctil, el juego y sus teclas van antes que las explicaciones. */
+#teclado { display: none; }
+@media (pointer: coarse) {
+  main { display: flex; flex-direction: column; padding-top: 0; }
+  #ficha { order: 1; margin-top: 16px; }
+  #pantalla { margin: 16px auto 0; }
+  #teclado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  #teclado button {
+    min-width: 56px;
+    min-height: 48px;
+    margin: 0;
+    touch-action: manipulation;
+    user-select: none;
+  }
 }
 
 /* Dentro del juego solo se ve el puntero de DOS. TRIBIAL2 limita la zona del

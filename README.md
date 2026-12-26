@@ -2,7 +2,9 @@
 
 Programas escritos en Turbo Pascal 7.0 durante el bachillerato (1998-2000) en
 el Instituto Universidad Laboral, recuperados para poder compilarlos y jugar
-en el navegador.
+en el navegador:
+
+**<https://jlcmes.github.io/JuegosEnPascal/>**
 
 | Programa | Qué es |
 | --- | --- |
@@ -26,25 +28,16 @@ docs/            Web que publica GitHub Pages
 android/         App de Android con la misma web dentro
 ```
 
-## Publicar en GitHub
+## Publicación de la web
 
-1. Crea en GitHub un repositorio **vacío** (sin README ni licencia). Con una
-   cuenta gratuita, GitHub Pages exige que sea público.
-2. Desde esta carpeta:
+GitHub Pages publica la carpeta `docs/` de la rama `main`, y se actualiza con
+cada `git push`. Se configura una sola vez en **Settings > Pages > Deploy from
+a branch**, con la rama `main` y la carpeta `/docs`.
 
-   ```
-   git remote add origin https://github.com/USUARIO/REPOSITORIO.git
-   git push -u origin main
-   ```
+Los cambios hay que subirlos con git. Si se arrastran los ficheros a la web de
+GitHub, no se convierten las tildes de los `.PAS`.
 
-   Hay que subirlo con `git push`. Si se arrastran los ficheros a la web de
-   GitHub, no se convierten las tildes de los `.PAS`.
-3. En el repositorio: **Settings > Pages > Deploy from a branch**, rama `main`,
-   carpeta `/docs`.
-
-En un par de minutos la web queda en `https://USUARIO.github.io/REPOSITORIO/`.
-
-Para probarla antes en local (abrir `index.html` directamente no funciona):
+Para probar la web en local (abrir `index.html` directamente no funciona):
 
 ```
 python3 -m http.server --directory docs

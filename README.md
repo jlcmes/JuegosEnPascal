@@ -23,6 +23,7 @@ bin/             Juegos compilados y preguntas en .DAT
 bin/soporte/     Controlador gráfico y fuentes de Borland que necesitan
 herramientas/    GENDAT.EXE (.TXT a .DAT) y empaquetar.py (bin/ a web)
 docs/            Web que publica GitHub Pages
+android/         App de Android con la misma web dentro
 ```
 
 ## Publicar en GitHub
@@ -51,13 +52,21 @@ python3 -m http.server --directory docs
 
 y abrir <http://localhost:8000>.
 
+## App de Android
+
+`android/compilar.sh` mete la web de `docs/` en un APK que funciona sin conexión
+(Android 7 o posterior). Los requisitos y la firma se explican al principio del
+script. Para publicar una versión nueva, sube `versionCode` en
+`AndroidManifest.xml` y firma con la misma clave.
+
 ## Modificar un juego
 
 1. Copia a la carpeta de Turbo Pascal los `.PAS` de `src/juegos` y `src/milib`.
    Turbo Pascal no se incluye aquí por ser software comercial.
 2. Abre el programa en DOSBox con `TURBO JUEGO.PAS` y pulsa F9.
 3. Copia el `.EXE` a `bin/`.
-4. Ejecuta `python3 herramientas/empaquetar.py` y sube los cambios.
+4. Ejecuta `python3 herramientas/empaquetar.py`, sube los cambios y, si usas la
+   app, vuelve a ejecutar `android/compilar.sh`.
 
 Para cambiar preguntas, edita el `.TXT` de `datos/`, ejecuta `GENDAT` en DOSBox
 en esa carpeta, copia el `.DAT` a `bin/` y repite el paso 4. Cada pregunta
@@ -79,6 +88,7 @@ la palabra `CORREGIDO` y conservan comentada la línea original.
 | `TANKEDL2` | Nunca había tanques en la fila ni en la columna 9 |
 | `TRIBIAL`, `TRIBIAL2` | Nunca salía la última pregunta de cada categoría |
 | `TRIBIAL`, `TRIBIAL2` | La partida se cortaba sin ganador con 4 quesitos contra 1 |
+| `TRIBIAL2` | La presentación no avanzaba con el teclado, solo con el ratón |
 | `RAIZ2` | Mostraba `-b/a` en lugar de su raíz cuadrada |
 | `RAIZ3`, `RAIZ4` | Rechazaban ecuaciones cuya solución es una raíz doble |
 | `RAIZ4` | Faltaban paréntesis en la fórmula de segundo grado |
